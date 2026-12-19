@@ -1,9 +1,9 @@
 # Sokoban
 
 ## Autores
-Marcelo Alejandro García Millán
-Carlos Andrés Borja Muñoz
-Deisy Catalina Melo Burbano
+- Marcelo Alejandro García Millán
+- Carlos Andrés Borja Muñoz
+- Deisy Catalina Melo Burbano
 
 ## Compilación
 
